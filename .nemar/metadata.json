@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS dataset for driving risk cognition of passengers in highly automated driving scenarios ",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 20 participants (ages 21-46; 5 female, 15 male) in a driving simulator. Participants experienced fourteen types of highly automated driving scenarios, and the dataset accompanies scenario data and subjective danger ratings. It is intended to support study of prefrontal activity differences between low-risk and high-risk driving episodes, with potential application to brain-computer interfaces and improving safety of the intended functionality (SOTIF).",
-  "methods_description": "An 8-channel fNIRS device recorded prefrontal cortex activity while 20 participants completed 12 driving simulator tasks each (240 planned tasks; 20 removed due to incorrect recording). Scenario data and subjective evaluations of the danger level of each VTD scenario segment are provided in participants.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 20 participants (ages 21-46; 5 female, 15 male) in a driving simulator. Each participant completed 12 tasks spanning fourteen types of highly automated driving scenarios, with age, sex and driving experience considered. It is intended to support research on differences in prefrontal activity between low-risk and high-risk driving episodes, and on brain-computer interface approaches to improving safety of the intended functionality (SOTIF).",
+  "methods_description": "Prefrontal cortex activity was recorded with an 8-channel fNIRS device while participants completed driving tasks in a driving simulator presenting highly automated driving scenarios. Of 240 planned tasks, 20 were removed because of incorrect recording. Subjective ratings of the danger level of the scenario segments are provided in participants.tsv.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -23,20 +23,15 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "automated driving"
+    },
+    {
+      "term": "driving risk cognition"
     },
     {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "automated driving"
-    },
-    {
-      "term": "driving risk cognition"
     },
     {
       "term": "driving simulator"
@@ -65,6 +60,11 @@
       "identifier": "https://nemar.org/dataset/on004973",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03353-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,8 +79,29 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "d137aefe1e34f3e4eb5862f5599a8d89317b11797b883bdc95b272e1a725ae54"
+  "funding_references": [
+    {
+      "funder_name": "National Science Foundation of China",
+      "award_number": "52072215"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "award_number": "U1964203"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "award_number": "52221005"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "award_number": "12361105"
+    },
+    {
+      "funder_name": "National key R&D Program of China",
+      "award_number": "2022YFB2503003"
+    }
+  ],
+  "source_hash": "f872664db8d26c300db409e46c8afd3e3aa81792fcd7df3a5fed0a8f69e27ebd"
 }
